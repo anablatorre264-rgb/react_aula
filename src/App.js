@@ -1,22 +1,23 @@
 import './App.css';
-import Logo from './componentes/Logo';
-import OpcoesHeader from './componentes/OpcoesHeader';
-import perfil from './imagens/perfil.svg';
-import sacola from './imagens/sacola.svg';
+import Header from './componentes/Header';
+import styled from 'styled-components'; 
+// styled-components é um container que guarda os estilos - css, é um container estilizado.
 
+const AppContainer =`
+  width: 100vw;
+  height: 100vw;
+  background-image: linear-gradient(90deg, #002f52 35%, #326589);
 
-const icones = [perfil, sacola];
+  .li {
+  list-style:none;
+};
+`
 
 function App() {
   return (
-    <div className="App">
-      <header className="App-header">
-      <Logo></Logo>
-      <OpcoesHeader></OpcoesHeader> {/* {um componente cria uma tag. */}
-
-      
-      </header>
-    </div>
+    <AppContainer>
+      <Header />
+    </AppContainer>
   );
 }
 
